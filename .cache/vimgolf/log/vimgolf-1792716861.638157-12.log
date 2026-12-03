@@ -1,0 +1,7 @@
+2026-10-23 00:54:21,640 - INFO - vimgolf started
+2026-10-23 00:54:21,640 - INFO - cleaning stale logs
+2026-10-23 00:54:21,641 - INFO - main(['/usr/local/bin/vimgolf', 'put', '5c393a580a5a300009888e2a'])
+2026-10-23 00:54:21,641 - INFO - put(5c393a580a5a300009888e2a)
+2026-10-23 00:55:08,240 - INFO - play(...)
+2026-10-23 00:55:08,249 - ERROR - unable to find vim
+2026-10-23 00:55:08,249 - INFO - exit(1)
